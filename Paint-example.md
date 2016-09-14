@@ -1,1 +1,1 @@
-This is preview result of Paint demo ![Paint demo]( QtSharpDemos/media/Paint_demo.png )
+This is preview result of Paint demo [[QtSharpDemos/media/Paint_demo.png]]
