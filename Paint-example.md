@@ -1,1 +1,3 @@
-This is preview result of Paint demo [[QtSharpDemos/media/Paint_demo.png]]
+This is preview result of Paint demo
+
+ [[media/Paint_demo.png]]
