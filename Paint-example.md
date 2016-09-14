@@ -1,0 +1,1 @@
+This is preview result of Paint demo ![Paint demo](https://www.dropbox.com/s/gebhccmgz9edjto/Paint_demo.png)
