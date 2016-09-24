@@ -14,7 +14,8 @@ This project contains compiled examples usage of Qt controls in managed .NET app
 
 * Download [QtSharp binary build](https://github.com/ddobrev/QtSharp/releases) (do not use Nuget package, it's pretty outdated) and unzip it in some folder ( I used 'd:\work\qtsharp' and project is referencing assemblies from there).
 * Clone or download QtSharpDemos and update QtSharp assembly references ( 'd:\work\qtsharp\' in my case)
-* Build and have fun 
+* Copy missing DLLs from QtShap build (ie. for 'QtCore.Sharp.dll' also copy 'QtCore-inlines.dll' from 'd:\work\qtsharp' into build directory (ie 'bin\Debug' or \bin\Release') for every referenced QtSharp file.
+* Build and have fun
 
 Note : Currently all demo examples are in folder GuiExample and referenced in Program.Main. This may change as project evolves.
 
