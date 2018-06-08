@@ -10,6 +10,6 @@ public class QQmlApplicationEngineDemo {
 }
 ~~~
 
-[main.qml](QtSharpDemos/tree/master/source/QtSharpDemos/media/QML/main.md)
+[main.qml](https://github.com/dsoronda/QtSharpDemos/blob/master/source/QtSharpDemos/media/QML/main.qml)
 
 [[media/QmlExample.png]]
